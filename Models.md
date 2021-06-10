@@ -33,3 +33,13 @@ class exampleModel extends model{
 }
 
 ```
+
+We can now use this model to select from
+
+```php
+$test = new exampleModel();
+
+$test->where("name", "someone")
+    ->where("test", "example")
+    ->limit(1)
+    ->get();
