@@ -40,6 +40,6 @@ We can now use this model to select from
 $test = new exampleModel();
 
 $test->where("name", "someone")
-    ->where("test", "example")
-    ->limit(1)
-    ->get();
+     ->where("test", "example")
+     ->limit(1)
+     ->get();
